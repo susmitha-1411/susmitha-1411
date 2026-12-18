@@ -35,7 +35,7 @@ I enjoy learning new technologies and building creative projects.
 ### Reach Me
 
 - **GitHub:** You're already here!
-- **LinkedIn:** Add your LinkedIn profile link here.
+- **LinkedIn:** https://www.linkedin.com/in/susmi0211/
 ----------------------------------------------------------------------------------------------------
 
 ### vision
